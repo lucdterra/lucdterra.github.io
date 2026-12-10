@@ -1,0 +1,13 @@
+Hello, 
+
+This is a test to see if this auto linking works. 
+Also, I noticed that something very important about working with AI is having it help you,
+not code for you...
+
+The problem with letting it code for you is that you lose control over what is going on.
+Plus,
+
+you don't learn and so are dependant on it if you want to make any further changes.
+
+There really is a delicate dance going on when working with these god-like machines.
+
