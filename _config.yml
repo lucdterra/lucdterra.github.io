@@ -1,0 +1,23 @@
+# Site settings for GitHub Pages (Jekyll).
+plugins:
+  - jekyll-optional-front-matter
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true      # a line break in your text = a line break on the page
+  math_engine: null
+
+# Every post lives at lucdodgeterra.com/writing/<name>/
+permalink: /writing/:title/
+
+defaults:
+  - scope:
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - drafts
+  - publish.sh
+  - README.md

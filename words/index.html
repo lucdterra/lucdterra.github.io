@@ -1,0 +1,23 @@
+---
+---
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>Words</h1>
+    <ul>
+    {% for file in site.static_files %}
+      {% if file.path contains '/words/' and file.extname == '.txt' %}
+        <li><a href="{{ file.path | relative_url }}">{{ file.basename | replace: "_", " " }}</a></li>
+      {% endif %}
+    {% endfor %}
+    </ul>
+  </body>
+</html>
+
+
+
+
+
+
+
+

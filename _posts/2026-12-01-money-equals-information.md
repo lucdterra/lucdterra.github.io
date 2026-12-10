@@ -1,3 +1,7 @@
+---
+title: "Money equals Information"
+---
+
 Dear World,
 
 I think money is information and information is money.

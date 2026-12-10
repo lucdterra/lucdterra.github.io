@@ -1,3 +1,7 @@
+---
+title: "Selfish Selflessness"
+---
+
 Dear World,
 
 I realized today that the best way to be selfish is to fully use someone, 
